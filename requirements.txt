@@ -1,0 +1,4 @@
+weaviate-client
+pypdf>=4.0
+gradio>=4.0
+python-dotenv>=1.0
